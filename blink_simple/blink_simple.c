@@ -3,7 +3,8 @@
  *
  * SPDX-License-Identifier: BSD-3-Clause
  * 
- * First create by Dr.YangHKim for Git test.. 260122
+ * First   :  create by Dr.YangHKim for Git test.. 260122
+ * Second  :  edited in git web whether its change is effect at local version..
  * 
  */
 
